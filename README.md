@@ -1,6 +1,6 @@
-# TipsRound.Com — 52+ Free Browser-Based Online Utility Tools & Bangla Tech Forum
+# TipsRound.Com — 56+ Free Browser-Based Online Utility Tools & Bangla Tech Forum
 
-[**TipsRound.Com**](https://tipsround.com/) (টিপস রাউন্ড) is an open Bangla tech forum, Q&A community, and international online utility hub featuring **52+ fast, free, and 100% privacy-friendly browser-based tools**.
+[**TipsRound.Com**](https://tipsround.com/) (টিপস রাউন্ড) is an open Bangla tech forum, Q&A community, and international online utility hub featuring **56+ fast, free, and 100% privacy-friendly browser-based tools**.
 
 Every tool runs directly inside your browser—no registration, no watermarks, and **no files are uploaded to any server**.
 
@@ -14,7 +14,7 @@ Every tool runs directly inside your browser—no registration, no watermarks, a
 
 * **All-in-One Hub:** Browse the full collection at [**tipsround.com/tools**](https://tipsround.com/tools).
 
-## Complete Directory of 52 Free Online Tools
+## Complete Directory of 56 Free Online Tools
 
 ### 1. Image, OCR & PDF Tools
 
@@ -30,6 +30,8 @@ Every tool runs directly inside your browser—no registration, no watermarks, a
 | **Image to PDF Converter** | Combine multiple JPG, PNG, or WebP images into a single PDF | [Open Tool](https://tipsround.com/tools/image-to-pdf) | 
 | **PDF to Images Converter** | Render PDF pages into crisp PNG, JPG, or WebP images (with ZIP download) | [Open Tool](https://tipsround.com/tools/pdf-to-images) | 
 | **PDF Merger & Splitter** | Merge multiple PDFs or extract specific page ranges privately | [Open Tool](https://tipsround.com/tools/pdf-merger-splitter) | 
+| **Passport Size Photo Maker** | Make passport-size photos (300×300 and print sheet) from any photo in the browser | [Open Tool](https://tipsround.com/tools/passport-photo-maker) |
+| **Background Remover** | Remove image background and download a transparent PNG, free in the browser | [Open Tool](https://tipsround.com/tools/background-remover) |
 
 ### 2. Text, Writing & Productivity Tools
 
@@ -43,6 +45,7 @@ Every tool runs directly inside your browser—no registration, no watermarks, a
 | **Markdown to HTML** | Convert Markdown syntax into clean HTML with live preview | [Open Tool](https://tipsround.com/tools/markdown-to-html) | 
 | **Lorem Ipsum Generator** | Generate placeholder paragraphs, sentences, or words for UI mockups | [Open Tool](https://tipsround.com/tools/lorem-ipsum-generator) | 
 | **Slug Generator** | Create clean, SEO-friendly URL slugs from any title | [Open Tool](https://tipsround.com/tools/slug-generator) | 
+| **Bangla Unicode ↔ Bijoy Converter** | Convert Bangla text between Unicode and Bijoy/ANSI encoding instantly | [Open Tool](https://tipsround.com/tools/bangla-converter) |
 
 ### 3. Developer, SEO & Web Tools
 
@@ -92,6 +95,16 @@ Every tool runs directly inside your browser—no registration, no watermarks, a
 | **BMI & Calorie Calculator** | Estimate Body Mass Index and daily calorie needs | [Open Tool](https://tipsround.com/tools/bmi-calorie-calculator) | 
 | **Unit Converter** | Convert length, weight, temperature, area, volume, and data units | [Open Tool](https://tipsround.com/tools/unit-converter) | 
 | **Number Base Converter** | Convert between Binary, Octal, Decimal, and Hexadecimal | [Open Tool](https://tipsround.com/tools/number-base-converter) | 
+| **Time Is — World Clock** | See the current time in Bangladesh and cities around the world at a glance | [Open Tool](https://tipsround.com/tools/time-is) |
+
+## 🌟 More Features on TipsRound
+- **Dashboard:** https://tipsround.com/dashboard
+- **Namaz Time (Bangladesh):** https://tipsround.com/namaz-time
+- **Govt Services:** https://tipsround.com/govt-services
+- **Online Games:** https://tipsround.com/games
+- **Bangladesh পরিচিতি:** https://tipsround.com/bangladesh/
+- **World পরিচিতি:** https://tipsround.com/world/
+- **Online File Share:** https://tipsround.com/online-file-share/
 
 ## Community & Platform Links
 
